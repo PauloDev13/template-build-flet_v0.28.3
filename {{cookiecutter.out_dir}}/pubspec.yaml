@@ -1,0 +1,95 @@
+name: webradio
+description: Aplicativo em Flet com splash e ícone personalizados
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.1.5 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flet_audio: ^0.25.2
+
+  serious_python: 0.9.2
+
+  path: ^1.9.0
+  url_strategy: ^0.2.0
+  cupertino_icons: ^1.0.6
+  path_provider: ^2.1.4
+  package_info_plus: ^8.0.2
+  window_manager: ^0.4.3
+  
+dependency_overrides:
+  flet: 0.28.3
+  record_linux: 1.2.1
+  record: 6.1.1
+
+  serious_python:
+    git:
+      url: https://github.com/flet-dev/serious-python.git
+      ref: hidden-files-fix
+      path: src/serious_python
+
+  wakelock_plus: ^1.2.10
+  web: ^1.0.0
+  window_manager: ^0.4.3
+  webview_flutter_android: ^4.0.0
+
+dev_dependencies:
+  flutter_launcher_icons: ^0.14.1
+  flutter_native_splash: ^2.4.1
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - app/app.zip
+    - app/app.zip.hash
+    - images/background.png
+
+flutter_launcher_icons:
+#  image_path: "images/background.png"
+  image_path: "images/icon.png"
+
+  android: true
+  image_path_android: "images/icon.png"
+  adaptive_icon_background: '#001c2a'
+  adaptive_icon_foreground: images/icon.png
+
+  ios: true
+  image_path_ios: "images/icon.png"
+  remove_alpha_ios: true
+
+  web:
+    generate: true
+    image_path: "images/icon.png"
+
+  windows:
+    generate: true
+    image_path: "images/icon.png"
+    icon_size: 256
+
+  macos:
+    generate: true
+    image_path: "images/icon.png"
+
+flutter_native_splash:
+  color: "#061b24"
+  image: "images/splash.png"
+
+  color_dark: "#001c2a"
+  image_dark: "images/icon.png"
+  
+  android_12:
+    image: "images/icon.png"
+    image_dark: "images/icon.png"
+
+  android: true
+  ios: false
+  web: false
+
+  color_android: "#001c2a"
+  color_dark_android: "#001c2a"
